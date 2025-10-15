@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Catálogo de Filmes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #141414;
+      color: #fff;
+    }
+    header {
+      background-color: #e50914;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .filme {
+      background-color: #1f1f1f;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .filme:hover {
+      transform: scale(1.05);
+    }
+    .filme img {
+      width: 100%;
+      display: block;
+    }
+    .filme h2 {
+      margin: 10px;
+      font-size: 1.2em;
+    }
+    .filme p {
+      margin: 10px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+    @media (max-width: 600px) {
+      header {
+        font-size: 1.5em;
+      }
+      .filme h2 {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>🎬 Meus Filmes Favoritos</header>
+
+<div class="catalogo">
+  <div class="filme">
+    <img src="https://m.media-amazon.com/images/I/81nC8N8V7UL._AC_UF894,1000_QL80_.jpg" alt="Vingadores: Ultimato">
+    <h2>Vingadores: Ultimato</h2>
+    <p>Os heróis se unem para reverter o estalar de dedos de Thanos.</p>
+  </div>
+  
+  <div class="filme">
+    <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SL1000_.jpg" alt="Homem-Aranha: Sem Volta Para Casa">
+    <h2>Homem-Aranha: Sem Volta Para Casa</h2>
+    <p>Peter Parker enfrenta vilões de diferentes universos.</p>
+  </div>
+
+  <div class="filme">
+    <img src="https://m.media-amazon.com/images/I/91JbrIWQNhL._AC_SL1500_.jpg" alt="Interestelar">
+    <h2>Interestelar</h2>
+    <p>Uma missão espacial para salvar a humanidade.</p>
+  </div>
+
+  <div class="filme">
+    <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SL1000_.jpg" alt="Matrix">
+    <h2>Matrix</h2>
+    <p>Neo descobre a verdade sobre a realidade virtual.</p>
+  </div>
+</div>
+
+</body>
+</html>
